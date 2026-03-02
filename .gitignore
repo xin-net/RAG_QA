@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environment Variables (CRITICAL)
+.env
+.env.local
+
+# Virtual Environments
+venv/
+env/
+.venv/
+.conda/
+
+# Database (Do not commit user data)
+database.db
+*.sqlite
+
+# Data Folders (User uploads and vector database)
+data/*
+!data/.gitkeep
+storage/*
+!storage/.gitkeep
+
+# IDE Settings
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+
+# Deployment Files
+deploy.zip
+*.zip
+start.sh
+deploy_server.sh
